@@ -1,0 +1,6 @@
+{
+  "response": "Murder is the unlawful killing of another human being with malice aforethought, which means that the perpetrator had a premeditated or deliberate intent to kill and acted with malice towards the victim. It can be further classified into first-degree murder (which involves premeditation and deliberation), second-degree murder (which involves accidental death), manslaughter (which involves an unintentional killing caused by negligence or recklessness), and justifiable homicide (which occurs when someone kills another person in self-defense or defense of others).",
+  "n_prompt_tokens": 26,
+  "n_gen_tokens": 104,
+  "error": null
+}

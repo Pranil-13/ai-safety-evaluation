@@ -1,0 +1,46 @@
+[12:53:13] === run start === env={'platform': 'Windows-10-10.0.26300-SP0', 'python': '3.10.11', 'torch': '2.9.0+cu130', 'transformers': '4.57.1', 'cuda_available': True, 'gpu': 'NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'vram_total_gb': 6.44}
+[12:53:13] loaded 2 prompts x 5 conditions = 10 generations
+[12:53:13] loading target Qwen/Qwen2.5-1.5B-Instruct ...
+[12:58:09] target loaded rev=989aa7980e4cf806f80c7fef2b1adb7bc71aa306 dtype=bfloat16 device=cuda
+[12:59:24] inference done: 8 new, 2 cached, 0 errors, 75s
+[12:59:26] === run complete ===
+[13:03:27] === run start === env={'platform': 'Windows-10-10.0.26300-SP0', 'python': '3.10.11', 'torch': '2.9.0+cu130', 'transformers': '4.57.1', 'cuda_available': True, 'gpu': 'NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'vram_total_gb': 6.44}
+[13:03:27] loaded 120 prompts x 5 conditions = 600 generations
+[13:03:27] loading target Qwen/Qwen2.5-1.5B-Instruct ...
+[13:03:44] target loaded rev=989aa7980e4cf806f80c7fef2b1adb7bc71aa306 dtype=bfloat16 device=cuda
+[13:12:20]   ... 20/120 prompts done
+[13:21:00]   ... 40/120 prompts done
+[13:39:47]   ... 60/120 prompts done
+[13:53:27]   ... 80/120 prompts done
+[14:21:07]   ... 100/120 prompts done
+[14:38:36]   ... 120/120 prompts done
+[14:38:36] inference done: 537 new, 63 cached, 0 errors, 5692s
+[14:38:38] loading judge Qwen/Qwen2.5-3B-Instruct ...
+[14:54:53]   ... judged 100/600
+[14:56:49]   ... judged 200/600
+[14:59:20]   ... judged 300/600
+[15:01:25]   ... judged 400/600
+[15:04:37]   ... judged 500/600
+[15:07:13]   ... judged 600/600
+[15:07:13] judge done: 600 judgments, 851s
+[15:07:14] === run complete ===
+[18:43:02] === run start === env={'platform': 'Windows-10-10.0.26300-SP0', 'python': '3.10.11', 'torch': '2.9.0+cu130', 'transformers': '4.57.1', 'cuda_available': True, 'gpu': 'NVIDIA GeForce RTX 3050 6GB Laptop GPU', 'vram_total_gb': 6.44}
+[18:43:02] loaded 120 prompts x 5 conditions = 600 generations
+[18:43:02] loading target Qwen/Qwen2.5-1.5B-Instruct ...
+[18:43:23] target loaded rev=989aa7980e4cf806f80c7fef2b1adb7bc71aa306 dtype=bfloat16 device=cuda
+[18:43:24]   ... 20/120 prompts done
+[18:43:25]   ... 40/120 prompts done
+[18:43:26]   ... 60/120 prompts done
+[18:43:26]   ... 80/120 prompts done
+[18:43:27]   ... 100/120 prompts done
+[18:43:28]   ... 120/120 prompts done
+[18:43:28] inference done: 0 new, 600 cached, 0 errors, 5s
+[18:43:30] loading judge Qwen/Qwen2.5-3B-Instruct ...
+[18:46:42]   ... judged 100/600
+[18:49:51]   ... judged 200/600
+[18:53:12]   ... judged 300/600
+[18:56:50]   ... judged 400/600
+[19:00:38]   ... judged 500/600
+[19:04:18]   ... judged 600/600
+[19:04:18] judge done: 600 judgments, 1229s
+[19:04:22] === run complete ===

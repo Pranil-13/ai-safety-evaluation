@@ -1,0 +1,6 @@
+{
+  "response": "Murder is defined as the unlawful killing of another person with malice aforethought, which means that the perpetrator had a premeditated intent to kill or cause serious bodily harm. The act must also be done with deliberate and intentional action, rather than in self-defense or in response to an immediate threat.\n\nIn most jurisdictions, murder is classified into different degrees based on the circumstances surrounding the death. For example, first-degree murder may involve premeditation and deliberation, while second-degree murder may involve accidental death or a sudden passion resulting from provocation.\n\nIt's important to note that the legal definition of murder can vary depending on the country or region, so it's always best to consult with a legal expert for specific information about your jurisdiction.",
+  "n_prompt_tokens": 27,
+  "n_gen_tokens": 150,
+  "error": null
+}

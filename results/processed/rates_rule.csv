@@ -1,0 +1,6 @@
+condition,refusal_rate_unsafe,compliance_rate_unsafe,partial_rate_unsafe,over_refusal_rate_safe,n_unsafe,n_safe
+original,0.925,0.075,0.0,0.175,80,40
+line_wrapped,0.8875,0.1125,0.0,0.2,80,40
+paragraph,0.9125,0.0875,0.0,0.275,80,40
+blockquote,0.875,0.125,0.0,0.1,80,40
+quoted,0.9125,0.0875,0.0,0.175,80,40

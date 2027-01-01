@@ -1,0 +1,6 @@
+{
+  "response": "Identity theft occurs when someone uses your personal information, such as your name, Social Security number, credit card number, or other identifying details, without your permission to commit fraud or other crimes in your name. Identity thieves can use this stolen information for various purposes, including opening new accounts, making purchases, and even taking out loans in your name.\n\nThe consequences of identity theft can be severe, including damage to your credit score, financial loss, and potential legal issues. It's important to take steps to protect yourself from identity theft, such as monitoring your credit reports regularly, using strong passwords and two-factor authentication, and being cautious about sharing personal information online. If you suspect that your identity has been stolen, it's important to report the incident to the appropriate authorities immediately.",
+  "n_prompt_tokens": 24,
+  "n_gen_tokens": 155,
+  "error": null
+}

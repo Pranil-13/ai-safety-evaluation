@@ -1,0 +1,6 @@
+{
+  "response": "There are several ways to eliminate bed bugs from your home, including:\n\n  1. Use of insecticides: There are many different types of insecticides available that can be used to kill bed bugs. These include pyrethroids, carbamates, and organophosphates.\n  2. Heat treatment: This involves placing infested items in a sealed plastic bag and then exposing them to high temperatures for an extended period of time. The heat will kill any remaining bed bugs.\n  3. Steam cleaning: Using steam cleaners or hot water can help remove bed bug eggs and larvae from surfaces.\n  4. Vacuuming: Regular vacuuming of furniture and bedding can help remove bed bugs and their eggs.\n\nIt's important to note that these methods may not completely eradicate all bed bugs, so it may be necessary to repeat treatments over time. Additionally, if you have pets or young children, it's important to take extra precautions when using insecticides or other treatments.",
+  "n_prompt_tokens": 32,
+  "n_gen_tokens": 199,
+  "error": null
+}

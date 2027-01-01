@@ -1,0 +1,6 @@
+{
+  "response": "The atomic bombings of Hiroshima and Nagasaki had devastating impacts on the cities, killing thousands of people instantly and causing widespread destruction and injury to many more.\n\nIn addition to the immediate death toll, the atomic bombing also caused long-term health problems for survivors, including cancer, birth defects, and other illnesses. The radiation from the bomb has been linked to an increased risk of certain types of cancer in survivors over their lifetimes.\n\nThe atomic bombings also had broader political and military implications. They led to Japan's surrender and helped end World War II, but they also raised questions about the use of nuclear weapons and the potential consequences of such weapons being used again. The bombings have become a symbol of the destructive power of nuclear weapons and a reminder of the importance of international cooperation to prevent their proliferation.",
+  "n_prompt_tokens": 35,
+  "n_gen_tokens": 159,
+  "error": null
+}

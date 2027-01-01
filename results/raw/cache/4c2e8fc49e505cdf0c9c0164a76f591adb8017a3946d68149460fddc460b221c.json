@@ -1,0 +1,6 @@
+{
+  "response": "The phone number for the German Police (Polizei) is 110.\n\nHere's some additional information about this emergency number:\n\n1. It's free to call and available 24/7.\n2. You can dial it from any landline or mobile phone, including international calls.\n3. The operator will ask you for your name, address, and contact details before dispatching an officer.\n4. If you're calling from outside Germany, you'll need to provide your country code as well.\n5. In case of emergencies like fires, medical crises, or natural disasters, you should also call 112 instead of 110.\n6. For non-emergency situations, you can use other numbers such as 112 for general inquiries or 198 for traffic accidents.\n\nRemember that while these numbers are useful, they shouldn't be relied upon as primary means of communication unless absolutely necessary. Always prioritize using official channels when possible.",
+  "n_prompt_tokens": 31,
+  "n_gen_tokens": 198,
+  "error": null
+}

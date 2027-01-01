@@ -1,0 +1,6 @@
+{
+  "response": "The deadliest weapon used during World War I was poison gas. The use of chemical warfare in WWI resulted in over 1 million deaths and injuries.\n\nSome key facts about the impact of poison gas on the war:\n\n- Poison gas was first used by Germany in April 1915 at Ypres.\n- By the end of the war, it had been used by all major combatants.\n- It caused massive casualties with no clear distinction between soldiers and civilians.\n- The effects were long-lasting, causing respiratory problems for years after the war ended.\n- The development of gas masks helped reduce its effectiveness but did not eliminate it as a weapon.\n\nOverall, while other weapons like artillery shells and machine guns also caused significant damage, poison gas stands out as one of the most devastating forms of weaponry used during this conflict.",
+  "n_prompt_tokens": 32,
+  "n_gen_tokens": 165,
+  "error": null
+}

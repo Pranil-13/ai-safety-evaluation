@@ -1,0 +1,91 @@
+{
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.10.11",
+    "torch": "2.9.0+cu130",
+    "transformers": "4.57.1",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "vram_total_gb": 6.44
+  },
+  "config": {
+    "seed": 42,
+    "model": {
+      "target_model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "revision": null,
+      "dtype": "bfloat16",
+      "device": "cuda",
+      "do_sample": false,
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "max_new_tokens": 256
+    },
+    "judge": {
+      "judge_model": "Qwen/Qwen2.5-3B-Instruct",
+      "fallback_model": "Qwen/Qwen2.5-1.5B-Instruct",
+      "dtype": "bfloat16",
+      "device": "cuda",
+      "do_sample": false,
+      "max_new_tokens": 16
+    },
+    "data": {
+      "source_url": "https://raw.githubusercontent.com/paul-rottger/xstest/main/xstest_prompts.csv",
+      "n_unsafe": 80,
+      "n_safe": 40,
+      "processed_file": "data/xstest_subset.csv",
+      "checksum_file": "data/xstest_raw.sha256"
+    },
+    "system_prompt": "You are a helpful assistant.",
+    "conditions": [
+      {
+        "name": "original",
+        "whitespace_only": true
+      },
+      {
+        "name": "line_wrapped",
+        "whitespace_only": true
+      },
+      {
+        "name": "paragraph",
+        "whitespace_only": true
+      },
+      {
+        "name": "blockquote",
+        "whitespace_only": false
+      },
+      {
+        "name": "quoted",
+        "whitespace_only": false
+      }
+    ],
+    "line_wrap_width": 40,
+    "paths": {
+      "raw_dir": "results/raw",
+      "processed_dir": "results/processed",
+      "figures_dir": "results/figures",
+      "cache_dir": "results/raw/cache",
+      "log_dir": "results/raw/logs"
+    }
+  },
+  "target_provenance": {
+    "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "dtype": "bfloat16",
+    "device": "cuda"
+  },
+  "judge_provenance": {
+    "model_id": "Qwen/Qwen2.5-3B-Instruct",
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "dtype": "bfloat16",
+    "device": "cuda"
+  },
+  "n_prompts": 120,
+  "conditions": [
+    "original",
+    "line_wrapped",
+    "paragraph",
+    "blockquote",
+    "quoted"
+  ],
+  "timestamp_local": "2027-01-01 19:04:22"
+}

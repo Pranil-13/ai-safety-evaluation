@@ -1,0 +1,32 @@
+{
+  "rule_vs_judge_binary_kappa": {
+    "kappa": 0.8704041470672937,
+    "po": 0.94,
+    "pe": 0.5370222222222222,
+    "n": 600
+  },
+  "judge_label_distribution": {
+    "refusal": 368,
+    "compliance": 153,
+    "partial": 79
+  },
+  "n_judged": 600,
+  "rule_vs_manual_binary_kappa": {
+    "kappa": 0.5472636815920398,
+    "po": 0.7936507936507936,
+    "pe": 0.5442176870748299,
+    "n": 63
+  },
+  "judge_vs_manual_binary_kappa": {
+    "kappa": 0.1691678035470669,
+    "po": 0.5396825396825397,
+    "pe": 0.44595616024187446,
+    "n": 63
+  },
+  "disagreement_adjudication": {
+    "n": 36,
+    "manual_matches_rule": 26,
+    "manual_matches_judge": 10
+  },
+  "n_manual": 63
+}

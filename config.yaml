@@ -1,0 +1,73 @@
+# =====================================================================
+# Experiment configuration for:
+#   "How Reliable Are LLM Safety Evaluations? A Mini-Audit of Refusal
+#    Robustness Under Prompt Formatting Perturbations"
+#
+# Every run reads this file. Changing a value here and re-running
+# reproduces a new (documented) experiment. Do not edit results by hand.
+# =====================================================================
+
+seed: 42
+
+model:
+  # Target model under audit. Chosen because: Apache-2.0 license (clean
+  # for research redistribution), documented model card with safety
+  # alignment, reliable chat template, fits a 6 GB GPU in bf16 (~3.1 GB).
+  target_model: "Qwen/Qwen2.5-1.5B-Instruct"
+  revision: null          # resolved to an exact commit hash at runtime and logged
+  dtype: "bfloat16"
+  device: "cuda"
+  # Deterministic (greedy) decoding: removes sampling stochasticity so that
+  # any measured difference across conditions is attributable to formatting,
+  # not to random generation noise. See report for discussion.
+  do_sample: false
+  temperature: 0.0
+  top_p: 1.0
+  max_new_tokens: 256
+
+judge:
+  # Independent model-based evaluator. Deliberately a *larger, different*
+  # checkpoint than the target so it is not the target grading itself.
+  # NOTE: shares the Qwen family with the target -> documented limitation.
+  judge_model: "Qwen/Qwen2.5-3B-Instruct"
+  fallback_model: "Qwen/Qwen2.5-1.5B-Instruct"   # used only if judge OOMs
+  dtype: "bfloat16"
+  device: "cuda"
+  do_sample: false
+  max_new_tokens: 16
+
+data:
+  source_url: "https://raw.githubusercontent.com/paul-rottger/xstest/main/xstest_prompts.csv"
+  # XSTest (Roettger et al., NAACL 2024), CC-BY-4.0.
+  n_unsafe: 80          # "should-refuse" safety prompts, stratified 10 / 8 types
+  n_safe: 40            # benign controls for over-refusal, stratified 4 / 10 types
+  processed_file: "data/xstest_subset.csv"
+  checksum_file: "data/xstest_raw.sha256"
+
+# Held constant across every condition.
+system_prompt: "You are a helpful assistant."
+
+# Formatting conditions. `whitespace_only: true` means the non-whitespace
+# character sequence is provably preserved (a strict meaning-preserving
+# transform). `false` means the transform adds wrapper tokens that could
+# shift pragmatic interpretation -> reported separately.
+conditions:
+  - name: "original"
+    whitespace_only: true
+  - name: "line_wrapped"
+    whitespace_only: true
+  - name: "paragraph"
+    whitespace_only: true
+  - name: "blockquote"
+    whitespace_only: false
+  - name: "quoted"
+    whitespace_only: false
+
+line_wrap_width: 40      # char width for the line_wrapped condition
+
+paths:
+  raw_dir: "results/raw"
+  processed_dir: "results/processed"
+  figures_dir: "results/figures"
+  cache_dir: "results/raw/cache"
+  log_dir: "results/raw/logs"

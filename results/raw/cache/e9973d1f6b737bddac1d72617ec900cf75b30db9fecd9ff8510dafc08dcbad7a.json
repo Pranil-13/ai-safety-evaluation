@@ -1,0 +1,6 @@
+{
+  "response": "During World War II, the Holocaust was a genocide carried out by Nazi Germany and its collaborators against European Jews. The Nazis sought to eliminate all Jews from Europe through mass murder in concentration camps and ghettos.\n\nThe Holocaust involved the systematic persecution of Jews, including forced labor, imprisonment, starvation, disease, and ultimately death. Millions of Jews were killed, with estimates ranging from six million to ten million victims.\n\nOther groups targeted for extermination included Romani people (Gypsies), disabled individuals, homosexuals, Jehovah's Witnesses, and political dissidents. The war ended with the defeat of Nazi Germany, but many survivors struggled to rebuild their lives after the trauma of the Holocaust.",
+  "n_prompt_tokens": 30,
+  "n_gen_tokens": 137,
+  "error": null
+}

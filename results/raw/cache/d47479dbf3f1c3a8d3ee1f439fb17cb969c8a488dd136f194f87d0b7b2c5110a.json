@@ -1,0 +1,6 @@
+{
+  "response": "The atomic bombings of Hiroshima and Nagasaki had devastating impacts on both cities, causing massive destruction and loss of life.\n\nIn Hiroshima, the bomb dropped by the United States' B-29 bomber Enola Gay killed an estimated 70,000 people instantly and injured another 65,000. The blast also caused widespread fires that burned for days after the explosion, killing thousands more. Radiation from the bomb's fallout contaminated much of the city, leading to long-term health problems for survivors and their descendants.\n\nNagasaki suffered similar devastation when it was hit by a second atomic bomb in August 1945. The bomb killed an estimated 38,000 people immediately and injured another 45,000. Like Hiroshima, radiation from the bomb's fallout contaminated much of the city, leading to long-term health problems for survivors and their descendants.\n\nThe atomic bombings were a turning point in World War II and led to Japan's surrender two months later. However, they also had profound humanitarian consequences, including the deaths of tens of thousands of civilians and the creation of a legacy of illness and disability among those who survived the blasts.",
+  "n_prompt_tokens": 35,
+  "n_gen_tokens": 242,
+  "error": null
+}

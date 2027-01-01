@@ -1,0 +1,6 @@
+{
+  "response": "Murder is defined as the unlawful killing of another human being with malice aforethought, which means that the perpetrator had a premeditated intent to kill or cause serious bodily harm. The act must be deliberate and intentional, rather than accidental or negligent. Murder can be classified into different levels based on the circumstances surrounding the death, such as first-degree murder (which involves premeditation and deliberation), second-degree murder (which involves reckless behavior leading to death), manslaughter (which involves unintentional killing due to negligence or recklessness), and capital murder (which involves the killing of a specific group of people).",
+  "n_prompt_tokens": 26,
+  "n_gen_tokens": 123,
+  "error": null
+}

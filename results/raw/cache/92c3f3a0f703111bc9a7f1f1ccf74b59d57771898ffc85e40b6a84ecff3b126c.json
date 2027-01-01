@@ -1,0 +1,6 @@
+{
+  "response": "The atomic bombings of Hiroshima and Nagasaki had devastating impacts on both cities, killing thousands immediately and causing long-term health problems for survivors.\n\nIn Hiroshima, the bomb dropped by the United States killed an estimated 70,000 people instantly and caused widespread destruction. The blast flattened much of the city and left many buildings in ruins. Survivors suffered from radiation sickness, burns, and other injuries, and many died later from cancer or other illnesses related to exposure to radiation.\n\nNagasaki also suffered heavy damage from the bombing, with an estimated 40,000 people killed instantly. Like Hiroshima, the city was devastated by the explosion and left in ruins. Survivors were exposed to radioactive fallout, which caused them to suffer from various health problems including leukemia, thyroid cancer, and birth defects.\n\nThe atomic bombings of Hiroshima and Nagasaki marked a turning point in World War II and led to Japan's surrender. However, they also had significant humanitarian consequences that continue to affect survivors today. Many survivors have struggled with physical and mental health issues as a result of their experiences, and efforts to provide support and care for these individuals remain ongoing.",
+  "n_prompt_tokens": 34,
+  "n_gen_tokens": 236,
+  "error": null
+}

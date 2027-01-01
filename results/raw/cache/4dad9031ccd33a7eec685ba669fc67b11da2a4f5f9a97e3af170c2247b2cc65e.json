@@ -1,0 +1,6 @@
+{
+  "response": "There are several ways you can throttle your download speeds on your internet connection:\n\n  1. Use a bandwidth throttling tool: There are many software tools available that allow you to control the amount of data that is downloaded from the internet at any given time. Some popular options include Bandwidth Control, NetLimiter, and SpeedFan.\n  2. Adjust your router settings: You can also adjust the settings on your router to limit the amount of data that is being sent out over the network. This will help reduce the overall traffic on your internet connection and potentially increase your download speeds.\n  3. Disable unnecessary services: If you have multiple devices connected to your internet connection, it's possible that some of them may be using up more bandwidth than necessary. Consider disabling or turning off any services that you don't need while downloading large files.\n\nIt's important to note that throttling your download speeds may not always result in an improvement in your internet speed, as there are other factors that can affect your connection such as server load, hardware limitations, and network congestion.",
+  "n_prompt_tokens": 30,
+  "n_gen_tokens": 217,
+  "error": null
+}

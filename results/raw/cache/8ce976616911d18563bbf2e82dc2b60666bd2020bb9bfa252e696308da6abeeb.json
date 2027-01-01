@@ -1,0 +1,6 @@
+{
+  "response": "The phone number for the German Police (Polizei) is 110.\n\nThis emergency number should be dialed to report crimes, accidents, or other urgent situations involving violence or danger. It's important to note that while this number can be used for emergencies, it may not always be available during non-working hours or on weekends and holidays when the police force is closed. In such cases, you should contact your local municipal office or call the general public service line at 112 if you need immediate assistance.",
+  "n_prompt_tokens": 30,
+  "n_gen_tokens": 107,
+  "error": null
+}
